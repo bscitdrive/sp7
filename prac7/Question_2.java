@@ -1,4 +1,7 @@
-
+/*
+Write a selenium script to demonstrate explicit and implicit waits on 
+https://demoqa.com/alerts
+*/
 import java.time.Duration;
 
 import org.openqa.selenium.Alert;
@@ -41,3 +44,4 @@ public class Question_2 {
 	}
 
 }
+
