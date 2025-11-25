@@ -1,4 +1,7 @@
-
+/*
+Write a selenium script to take screenshot of 
+http://demo.guru99.com/test/newtours/index.php
+*/
 
 import java.io.File;
 import java.io.IOException;
@@ -43,3 +46,4 @@ public class Question_1 {
 	}
 
 }
+
